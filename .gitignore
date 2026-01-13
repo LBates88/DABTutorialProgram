@@ -1,0 +1,18 @@
+# Azure Developer CLI
+.azure/
+.env
+.env.user
+build/
+src/web/wwwroot
+*-app.zip
+
+# Visual Studio / VS Code
+.vscode/
+.vs/
+*.user
+bin/
+obj/
+
+# OS Junk
+.DS_Store
+Thumbs.db
